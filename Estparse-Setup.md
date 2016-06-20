@@ -1,0 +1,1 @@
+[Smartsheet Setup Guide](https://docs.google.com/document/d/1xQP6Iqgg7FLYi-7lSL9AMi3dVSbd6JGtE38gbUtyVaw/pub)
